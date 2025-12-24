@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Profile Layout Test</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Tailwind CDN (for local testing only) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+
+    .flex {
+    display: flex;}
+
+.justify-start {
+    justify-content: flex-start;}
+
+.justify-start {
+    justify-content: flex-start;}
+
+.gap-8 {
+    gap: 2rem;}
+
+.mb-12 {
+    margin-bottom: 3rem;}
+
+
+
+.gap-8 {
+    gap: 2rem;}
+.flex-wrap {
+    flex-wrap: wrap;
+}
+.responsive-grid {
+    /*grid-template-columns: repeat(3, minmax(0, 1fr));*/
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.grid {
+    display: grid;
+}
+.mt-4 {
+    margin-top: 1rem;
+}
+
+
+  </style>
+</head>
+<body class="p-8 bg-white text-gray-900">
+
+  <div class="flex flex-col sm:flex-row justify-start items-start sm:items-center gap-8 mb-12">
+    <img
+      class="h-48 w-48 object-cover rounded-lg shadow-xl"
+      src="/build_assets/_assets/ariel-UO3FE2WU.webp"
+      alt="Ariel Martinez"
+    >
+
+    <div>
+      <div class="prose dark:prose-invert prose-a:text-primary" style="max-width:none">
+        <h2>
+          AXXXX MXXXXXXXX
+          <span class="text-gray-500 font-normal">Head of Curation</span>
+        </h2>
+      </div>
+
+      <p>Pronouns: She/Her</p>
+
+      <div class="mt-2">
+        <a href="https://twitter.com/arielmtnz0" target="_blank" class="inline-block mr-2">
+          <svg viewBox="0 0 15 15" class="h-6 w-6" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M7.23336 4.69629C7.23336 2.96884 8.63335 1.56857 10.36 1.56857C11.3736 1.56857 12.183 2.04804 12.7254 2.74385C13.3079 2.62467 13.8557 2.40913 14.3513 2.11508C14.1559 2.72598 13.7424 3.2396 13.2033 3.56463C13.7334 3.50361 14.2364 3.36302 14.7048 3.15546C14.3667 3.66183 13.9431 4.10736 13.4561 4.47034C13.4823 4.64672 13.4956 4.82427 13.4956 5.00079C13.4956 8.6871 10.6873 12.9746 5.52122 12.9746C3.93906 12.9746 2.46544 12.511 1.22505 11.7152C1.20582 10.8202 1.37438 10.7309 1.5554 10.7522C2.47066 10.8601 3.38568 10.7485 4.19219 10.3962C3.39226 10.0434 2.77129 9.35975 2.50204 8.51974C1.96391 7.50819 1.55973 6.68208 1.55973 5.76143V5.72759C1.55973 5.56814 1.64411 5.42059 1.78155 5.33974C1.70549 4.86154 1.58116 4.37984 1.58116 3.86958C1.58116 3.40165 1.58384 2.81192 1.91332 2.28081C3.86536 3.57126 5.44066 4.49583 7.23366 4.73961Z" />
+          </svg>
+        </a>
+
+        <a href="https://www.instagram.com/arielmtnz" target="_blank" class="inline-block mr-2">
+          <svg viewBox="0 0 15 15" class="h-6 w-6" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M12.9091 12.909C13.2365 12.5817 13.4918 12.1895 13.6588 11.7577C13.8195 11.3443 13.9294 10.8718 13.961 10.1799C13.9926 9.48665 14.0001 9.26529 14.0001 7.50001C14.0001 5.73473 13.9926 5.51328 13.961 4.82008C13.9294 4.12821 13.8195 3.65573 13.6588 3.24228C13.4956 2.80857 13.2398 2.41567 12.9091 2.091C12.5844 1.76028 12.1915 1.50437 11.7578 1.34113C11.3443 1.18056 10.8718 1.0707 10.1799 1.03924C9.48675 1.00748 9.26537 1 7.50006 1C5.73476 1 5.51333 1.00748 4.82014 1.03912C4.12826 1.0707 3.65578 1.18056 3.24233 1.34125C2.80862 1.50447 2.41573 1.76032 2.09105 2.09098C1.76032 2.41563 1.5044 2.80852 1.34113 3.24225C1.18056 3.65573 1.0707 4.12821 1.03924 4.82008C1.00748 5.51328 1 5.73471 1 7.50001C1 9.26532 1.00748 9.48675 1.03924 10.1799C1.07083 10.8718 1.18069 11.3443 1.34138 11.7577C1.5046 12.1915 1.76045 12.5843 2.09111 12.909C2.41578 13.2397 2.80867 13.4955 3.24238 13.6587C3.65586 13.8194 4.12834 13.9293 4.82019 13.9609C5.51348 13.9925 5.73483 14 7.50012 14C9.2654 14 9.48685 13.9925 10.18 13.9609C10.8719 13.9293 11.3444 13.8194 11.7578 13.6587Z" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-4">
+        <p><b class="text-blue-600">Captivated by:</b><br>AXXXXXX, PXXXXXXXX, the OXXXXX</p>
+        <p><b class="text-blue-600">Can’t live without:</b><br>LXXXXXX, LXXX, HXXXXXX</p>
+        <p><b class="text-blue-600">Deeply grateful for:</b><br>FXXXXXXs, NXXXXXXXX</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
